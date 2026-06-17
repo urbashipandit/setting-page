@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Settings — Untitled UI</title>
+
+  <!-- Icons -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@tabler/icons-webfont@latest/tabler-icons.min.css" />
+
+  <!-- Your CSS -->
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+<div class="app">
+
+  <!-- ══════════════════════════════
+       SIDEBAR
+  ══════════════════════════════ -->
+  <div class="sidebar">
+
+    <div class="logo">
+      <i class="ti ti-leaf logo-icon"></i>
+      Untitled UI
+    </div>
+
+    <div class="nav-section">
+      <div class="nav-item"><i class="ti ti-home"></i> Home</div>
+      <div class="nav-item"><i class="ti ti-layout-dashboard"></i> Dashboard</div>
+      <div class="nav-item"><i class="ti ti-layers-subtract"></i> Projects</div>
+      <div class="nav-item"><i class="ti ti-checkbox"></i> Tasks <span class="badge">10</span></div>
+      <div class="nav-item"><i class="ti ti-chart-pie"></i> Reporting</div>
+      <div class="nav-item"><i class="ti ti-users"></i> Users</div>
+    </div>
+
+    <div class="nav-divider"></div>
+
+    <div class="nav-bottom">
+      <div class="nav-item"><i class="ti ti-bell"></i> Notifications <span class="badge">4</span></div>
+      <div class="nav-item"><i class="ti ti-lifebuoy"></i> Support</div>
+      <div class="nav-item"><i class="ti ti-settings"></i> Settings</div>
+    </div>
+
+    <!-- Messages -->
+    <div class="msg-section">
+      <div class="msg-label">
+        <span>Messages</span>
+        <a href="#">View all</a>
+      </div>
+      <div class="msg-row">
+        <div class="msg-avatar" style="background:#b08060;"></div>
+        <span class="msg-name">...........</span>
+        <span class="msg-count">4</span>
+      </div>
+      <div class="msg-row">
+        <div class="msg-avatar" style="background:#7a9cc0;"></div>
+        <span class="msg-name">...........</span>
+        <span class="msg-count">2</span>
+      </div>
+      <div class="msg-row">
+        <div class="msg-avatar" style="background:#9090a0;"></div>
+        <span class="msg-name">..........</span>
+        <span class="msg-count">6</span>
+      </div>
+      <div class="msg-row">
+        <div class="msg-avatar" style="background:#a09090;"></div>
+        <span class="msg-name">...........</span>
+        <span class="msg-count">2</span>
+      </div>
+    </div>
+
+    <!-- User Row — updated dynamically by script.js via setUser() -->
+    <div class="user-row">
+      <div class="user-avatar">??</div>
+      <div class="user-info">
+        <div class="user-name">Your Name</div>
+        <div class="user-handle">@handle</div>
+      </div>
+      <i class="ti ti-selector" style="color:#bbb; font-size:16px;"></i>
+    </div>
+
+  </div><!-- /sidebar -->
+
+
+  <!-- ══════════════════════════════
+       MAIN + MODAL
+  ══════════════════════════════ -->
+  <div class="main">
+    <div class="bg-placeholder"></div>
+
+    <div class="modal-wrap">
+      <div class="modal">
+
+        <!-- Gradient Banner -->
+        <div class="modal-banner">
+          <button class="modal-close"><i class="ti ti-x"></i></button>
+        </div>
+
+        <div class="modal-body">
+
+          <!-- Profile Row -->
+          <div class="profile-row">
+            <div class="profile-pic">
+              <!--
+                To use a real photo, replace the <svg> below with:
+                <img src="your-photo.jpg" alt="Profile photo">
+              -->
+              <svg viewBox="0 0 84 84" xmlns="http://www.w3.org/2000/svg" width="84" height="84">
+                <rect width="84" height="84" fill="#c5a070"/>
+                <ellipse cx="42" cy="34" rx="18" ry="20" fill="#e8c9a0"/>
+                <ellipse cx="42" cy="80" rx="30" ry="22" fill="#e8c9a0"/>
+                <ellipse cx="42" cy="30" rx="14" ry="8" fill="#6b4226"/>
+                <ellipse cx="30" cy="28" rx="6"  ry="4" fill="#6b4226"/>
+                <ellipse cx="54" cy="28" rx="6"  ry="4" fill="#6b4226"/>
+              </svg>
+              <div class="verified-badge"><i class="ti ti-check"></i></div>
+            </div>
+
+            <div class="profile-info">
+              <h2>Settings</h2>
+              <p id="user-email">user@example.com</p>
+            </div>
+
+            <div class="profile-actions">
+              <span class="handle-link" id="user-handle">
+                @handle <i class="ti ti-external-link" style="font-size:13px;"></i>
+              </span>
+              <button class="view-btn">View profile</button>
+            </div>
+          </div><!-- /profile-row -->
+
+          <!-- Tabs -->
+          <div class="tabs">
+            <div class="tab active" data-tab="My details">My details</div>
+            <div class="tab" data-tab="Profile">Profile</div>
+            <div class="tab" data-tab="Password">Password</div>
+            <div class="tab" data-tab="Team">Team <span class="tab-badge">48</span></div>
+            <div class="tab" data-tab="Plan">Plan</div>
+            <div class="tab" data-tab="Billing">Billing</div>
+            <div class="tab" data-tab="Email">Email</div>
+            <div class="tab" data-tab="Notifications">Notifications <span class="tab-badge">2</span></div>
+            <div class="tab" data-tab="Integrations">Integrations</div>
+            <div class="tab" data-tab="API">API</div>
+          </div>
+
+          <div class="tab-panels">
+            <div class="tab-panel active" data-tab="My details">
+              <div class="section-title">My details</div>
+              <div class="section-sub">Use the five steps below to update the main profile areas in one place.</div>
+
+              <div class="step-card">
+                <div class="step-meta">
+                  <span class="step-number">1</span>
+                  <h3 class="step-title">Profile</h3>
+                </div>
+                <p class="step-text">Update your name, username, and profile email so your account looks complete and professional.</p>
+              </div>
+
+              <div class="step-card">
+                <div class="step-meta">
+                  <span class="step-number">2</span>
+                  <h3 class="step-title">Personal details</h3>
+                </div>
+                <p class="step-text">Add basic personal information like phone number and location so people can contact you easily.</p>
+              </div>
+
+              <div class="step-card">
+                <div class="step-meta">
+                  <span class="step-number">3</span>
+                  <h3 class="step-title">Team</h3>
+                </div>
+                <p class="step-text">Set your team name, team size, and shared workspace details for better collaboration.</p>
+              </div>
+
+              <div class="step-card">
+                <div class="step-meta">
+                  <span class="step-number">4</span>
+                  <h3 class="step-title">Email</h3>
+                </div>
+                <p class="step-text">Choose how you want to receive messages and email updates from the app.</p>
+              </div>
+
+              <div class="step-card">
+                <div class="step-meta">
+                  <span class="step-number">5</span>
+                  <h3 class="step-title">Notifications</h3>
+                </div>
+                <p class="step-text">Review alert settings for messages, team updates, and security events.</p>
+              </div>
+
+              <div class="modal-footer">
+                <button class="btn-cancel">Cancel</button>
+                <button class="btn-update">Save changes</button>
+              </div>
+            </div>
+
+            <div class="tab-panel" data-tab="Profile">
+              <div class="section-title">Profile</div>
+              <div class="section-sub">Edit your public profile information and account details.</div>
+            </div>
+
+            <div class="tab-panel" data-tab="Password">
+              <div class="section-title">Password</div>
+              <div class="section-sub">Please enter your current password to change your password.</div>
+              <hr class="form-divider">
+
+              <div class="field-row">
+                <div class="field-label">Current password</div>
+                <div class="field-input"><input type="password" placeholder="••••••••"></div>
+              </div>
+
+              <div class="field-row">
+                <div class="field-label">New password</div>
+                <div class="field-input">
+                  <input type="password" placeholder="••••••••">
+                  <div class="field-hint">Your new password must be more than 8 characters.</div>
+                </div>
+              </div>
+
+              <div class="field-row">
+                <div class="field-label">Confirm new password</div>
+                <div class="field-input"><input type="password" placeholder="••••••••"></div>
+              </div>
+
+              <div class="modal-footer">
+                <button class="btn-cancel">Cancel</button>
+                <button class="btn-update">Update password</button>
+              </div>
+            </div>
+
+            <div class="tab-panel" data-tab="Team">
+              <div class="section-title">Team</div>
+              <div class="section-sub">Manage members, invitations, and team roles for your workspace.</div>
+            </div>
+
+            <div class="tab-panel" data-tab="Email">
+              <div class="section-title">Email</div>
+              <div class="section-sub">Update your email preferences and notification delivery options.</div>
+            </div>
+
+            <div class="tab-panel" data-tab="Notifications">
+              <div class="section-title">Notifications</div>
+              <div class="section-sub">Control what alerts you receive from the app.</div>
+            </div>
+          </div>
+
+        </div><!-- /modal-body -->
+      </div><!-- /modal -->
+    </div><!-- /modal-wrap -->
+  </div><!-- /main -->
+
+</div><!-- /app -->
+
+<!-- Your JS — must be at the bottom so the DOM is ready -->
+<script src="script.js"></script>
+
+</body>
+</html>
